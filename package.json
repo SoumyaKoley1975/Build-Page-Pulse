@@ -1,0 +1,15 @@
+{
+    "name": "pagepulse-mern",
+    "version": "1.0.0",
+    "description": "Page Pulse - SEO & Speed Performance Auditor built with MongoDB, Express, React, Node.js.",
+    "scripts": {
+        "setup": "npm install && npm run install-all",
+        "install-all": "npm install --prefix backend && npm install --prefix frontend",
+        "backend": "npm run dev --prefix backend",
+        "frontend": "npm run dev --prefix frontend",
+        "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+    },
+    "dependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
