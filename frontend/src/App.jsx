@@ -658,7 +658,7 @@ function App() {
             {/* FOOTER SECTION: REQUIRED FOR DIGITAL HEROESCO */}
             <footer className="app-footer">
                 <span className="footer-credit">
-                    Built for <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">Digital Heroes Training Task</a><br />
+                    {/*Built for <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">Digital Heroes Training Task</a>*/}<br />
                     Built & Maintaind by Soumya Koley @ 2026
                 </span>
                 {/*<span style={{ opacity: 0.6 }}>Page Pulse v1.0.0 MERN Auditor - Port 5173 / API Port 5050</span>*/}
